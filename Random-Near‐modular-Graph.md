@@ -41,7 +41,7 @@ and the external red degree is at most $dh$, where $h$ is the height of tree $T$
 
 Hence, the maximum red degree is $\mathcal{O}(r + dh) = \mathcal{O}(r + d \log n)$.
 
-For the original question, I propose a polylog twin-width model, $M_2(n, \log^2 n, \log n)$.
+Finally, I propose a polylog twin-width model, $M_2(n, \log^2 n, \log n)$.
 In this model, twin-width grows in $\mathcal{O}(\log^2 n + \log n \cdot \log n) = \mathcal{O}(\log^2 n)$.
 
 I implemented this graph generator [here](https://github.com/mogproject/graph-generators/blob/main/src/main/python/generator/bounded_tww.py)
