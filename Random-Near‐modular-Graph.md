@@ -1,10 +1,8 @@
-My idea is to use a tree of bounded width, but without the substitute operation.
-I propose a model $M_2(n,r,d)$ with three integers as parameters.
-The first step is the same as $M_1(n,r,p)$;
-we construct a complete $r$-ary tree $T$ with $n$ leaves.
+I propose a model $\textsf{RandomNearModularGraph}(n,r,d)$ with three integers as parameters.
+The first step is to construct a complete $r$-ary tree $T$ with $n$ leaves (such a tree must exist).
 Each node represents a graph, and all leaves are single vertices.
 
-We process this tree in bottom-up.
+We process this tree in the bottom-up manner.
 At a node in $T$ with children $G_1,G_2,\ldots,G_\ell$,
 we create a graph $G$ as follows:
 (1) create the disjoint union of all graphs $G_1,G_2,\ldots,G_\ell$,
@@ -41,7 +39,9 @@ and the external red degree is at most $dh$, where $h$ is the height of tree $T$
 
 Hence, the maximum red degree is $\mathcal{O}(r + dh) = \mathcal{O}(r + d \log n)$.
 
-Finally, I propose a polylog twin-width model, $M_2(n, \log^2 n, \log n)$.
+----
+
+Finally, I propose a polylog twin-width model, $\textsf{RandomNearModularGraph}(n, \log^2 n, \log n)$.
 In this model, twin-width grows in $\mathcal{O}(\log^2 n + \log n \cdot \log n) = \mathcal{O}(\log^2 n)$.
 
 I implemented this graph generator [here](https://github.com/mogproject/graph-generators/blob/main/src/main/python/generator/bounded_tww.py)
