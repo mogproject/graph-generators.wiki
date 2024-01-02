@@ -7,7 +7,7 @@ At a node in $T$ with children $G_1,G_2,\ldots,G_\ell$,
 we create a graph $G$ as follows:
 (1) create the disjoint union of all graphs $G_1,G_2,\ldots,G_\ell$,
 and (2) randomly add edges between $u \in G_i$ and $v \in G_j$ such that $i \neq j$
-while maintaining the property $|\{uv \mid u \in G_i, v \in V(G) \setminus G_i\}| \leq d$
+while maintaining the property $|\\{uv \mid u \in G_i, v \in V(G) \setminus G_i\\}| \leq d$
 for every $1 \leq i \leq \ell$,
 or equivalently, the size of the cut $(V(G_i), V(G \setminus G_i))$ in $G$ is at most $d$.
 Intuitively, we want to create a graph $G$ such that
