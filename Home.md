@@ -1,5 +1,6 @@
-Welcome to the graph-generators wiki!
+## Graph Generators
 
+- [Random near-modular graph](https://github.com/mogproject/graph-generators/wiki/Random-Near%E2%80%90modular-Graph)
 
 ## Installing Manim Community
 
